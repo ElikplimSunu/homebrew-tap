@@ -1,6 +1,6 @@
 cask "threatsketch" do
-  version "0.6.0"
-  sha256 "5d1457bd9c3ce92128b5a7824c64257df5a6167b1077b07e0121555b1fa3221e"
+  version "0.7.0"
+  sha256 "a02cb2a42225f978fd88cf6dcf9af9c982f976df8e32260a253c79d109bf1748"
 
   url "https://github.com/ElikplimSunu/threatsketch/releases/download/v#{version}/ThreatSketch_#{version}_universal.dmg"
   name "ThreatSketch"
